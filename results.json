@@ -1,0 +1,297 @@
+{
+  "seeds": {
+    "verification": 20260224,
+    "dataset": 16022025
+  },
+  "property_based_testing": {
+    "sequences": 300,
+    "operations": 6072,
+    "allocation_invariant_checks": 1857,
+    "violations": 0,
+    "append_only_preserved": true,
+    "log_entries": 6072
+  },
+  "guard_testing": {
+    "trials_each": 2000,
+    "below_minimum_rejected": 2000,
+    "over_disbursement_rejected": 2000
+  },
+  "bounded_exhaustive": {
+    "cases": 1005201,
+    "amount_range": [
+      0,
+      200
+    ],
+    "bps_range": [
+      5000,
+      10000
+    ],
+    "violations": 0
+  },
+  "mutation_testing": {
+    "mutation_a": {
+      "cases": 1005201,
+      "violations_detected": 16471
+    },
+    "mutation_b": {
+      "cases": 1005000,
+      "violations_detected": 957744
+    },
+    "seeded_end_to_end": {
+      "total": 3,
+      "correct": {
+        "iplc": 2,
+        "other": 1,
+        "ok": true
+      },
+      "mutation_a": {
+        "iplc": 1,
+        "other": 2,
+        "ok": false
+      }
+    }
+  },
+  "synthetic_dataset": {
+    "log_entries": 2032,
+    "organisations": 50,
+    "contributions": 500,
+    "allocations": 500,
+    "total_contributions_minor_units": 74897183,
+    "total_iplc_minor_units": 43993806,
+    "aggregate_iplc_share_percent": 58.73,
+    "total_disbursements_minor_units": 24108852,
+    "invariant_violations": 0,
+    "seed": 16022025
+  },
+  "benchmark_summary": {
+    "questions": 32,
+    "correct": 32,
+    "accuracy_percent": 100.0
+  },
+  "benchmark_results": [
+    {
+      "question": "What is the total contributed overall?",
+      "ground_truth": 74897183,
+      "interface_value": 74897183,
+      "citations": 5,
+      "correct": true
+    },
+    {
+      "question": "What is the total allocated overall?",
+      "ground_truth": 74897183,
+      "interface_value": 74897183,
+      "citations": 5,
+      "correct": true
+    },
+    {
+      "question": "How much went to IPLCs overall?",
+      "ground_truth": 43993806,
+      "interface_value": 43993806,
+      "citations": 5,
+      "correct": true
+    },
+    {
+      "question": "How much went to other purposes overall?",
+      "ground_truth": 30903377,
+      "interface_value": 30903377,
+      "citations": 5,
+      "correct": true
+    },
+    {
+      "question": "What is the total number of allocations?",
+      "ground_truth": 500,
+      "interface_value": 500,
+      "citations": 5,
+      "correct": true
+    },
+    {
+      "question": "What is the total contributed?",
+      "ground_truth": 74897183,
+      "interface_value": 74897183,
+      "citations": 5,
+      "correct": true
+    },
+    {
+      "question": "What is the sum of all IPLC amounts?",
+      "ground_truth": 43993806,
+      "interface_value": 43993806,
+      "citations": 5,
+      "correct": true
+    },
+    {
+      "question": "What is the sum of all other amounts?",
+      "ground_truth": 30903377,
+      "interface_value": 30903377,
+      "citations": 5,
+      "correct": true
+    },
+    {
+      "question": "What percentage of the funds went to IPLCs?",
+      "ground_truth": 58.73,
+      "interface_value": 58.73,
+      "citations": 5,
+      "correct": true
+    },
+    {
+      "question": "What is the aggregate IPLC share?",
+      "ground_truth": 58.73,
+      "interface_value": 58.73,
+      "citations": 5,
+      "correct": true
+    },
+    {
+      "question": "Is the IPLC share at least 50 percent?",
+      "ground_truth": true,
+      "interface_value": true,
+      "citations": 1,
+      "correct": true
+    },
+    {
+      "question": "How much more than the minimum went to IPLCs?",
+      "ground_truth": 6545215,
+      "interface_value": 6545215,
+      "citations": 5,
+      "correct": true
+    },
+    {
+      "question": "How many contributing organisations are there?",
+      "ground_truth": 50,
+      "interface_value": 50,
+      "citations": 1,
+      "correct": true
+    },
+    {
+      "question": "How many contributions are there?",
+      "ground_truth": 500,
+      "interface_value": 500,
+      "citations": 1,
+      "correct": true
+    },
+    {
+      "question": "How many allocations are there?",
+      "ground_truth": 500,
+      "interface_value": 500,
+      "citations": 5,
+      "correct": true
+    },
+    {
+      "question": "How many disbursements are there?",
+      "ground_truth": 266,
+      "interface_value": 266,
+      "citations": 1,
+      "correct": true
+    },
+    {
+      "question": "How many attestations are there?",
+      "ground_truth": 266,
+      "interface_value": 266,
+      "citations": 1,
+      "correct": true
+    },
+    {
+      "question": "What are the total authorised disbursements overall?",
+      "ground_truth": 24108852,
+      "interface_value": 24108852,
+      "citations": 1,
+      "correct": true
+    },
+    {
+      "question": "What is the total disbursed?",
+      "ground_truth": 24108852,
+      "interface_value": 24108852,
+      "citations": 1,
+      "correct": true
+    },
+    {
+      "question": "How many disbursement authorisations were issued?",
+      "ground_truth": 266,
+      "interface_value": 266,
+      "citations": 1,
+      "correct": true
+    },
+    {
+      "question": "What is the total contributed in 2025?",
+      "ground_truth": 25832452,
+      "interface_value": 25832452,
+      "citations": 1,
+      "correct": true
+    },
+    {
+      "question": "What is the total contributed in 2026?",
+      "ground_truth": 23073884,
+      "interface_value": 23073884,
+      "citations": 1,
+      "correct": true
+    },
+    {
+      "question": "What is the total contributed in 2027?",
+      "ground_truth": 25990847,
+      "interface_value": 25990847,
+      "citations": 1,
+      "correct": true
+    },
+    {
+      "question": "How many contributions were made in 2025?",
+      "ground_truth": 168,
+      "interface_value": 168,
+      "citations": 1,
+      "correct": true
+    },
+    {
+      "question": "How many contributions were made in 2026?",
+      "ground_truth": 166,
+      "interface_value": 166,
+      "citations": 1,
+      "correct": true
+    },
+    {
+      "question": "How many contributions were made in 2027?",
+      "ground_truth": 166,
+      "interface_value": 166,
+      "citations": 1,
+      "correct": true
+    },
+    {
+      "question": "Does IPLC plus other equal total contributions?",
+      "ground_truth": true,
+      "interface_value": true,
+      "citations": 1,
+      "correct": true
+    },
+    {
+      "question": "Are there any invariant violations?",
+      "ground_truth": true,
+      "interface_value": true,
+      "citations": 1,
+      "correct": true
+    },
+    {
+      "question": "Is the append-only log intact?",
+      "ground_truth": true,
+      "interface_value": true,
+      "citations": 1,
+      "correct": true
+    },
+    {
+      "question": "Do total disbursements not exceed total contributions?",
+      "ground_truth": true,
+      "interface_value": true,
+      "citations": 1,
+      "correct": true
+    },
+    {
+      "question": "Is conservation of funds satisfied?",
+      "ground_truth": true,
+      "interface_value": true,
+      "citations": 1,
+      "correct": true
+    },
+    {
+      "question": "Is the mandatory IPLC share respected overall?",
+      "ground_truth": true,
+      "interface_value": true,
+      "citations": 1,
+      "correct": true
+    }
+  ]
+}
