@@ -1,0 +1,39 @@
+[profile.default]
+src = "src"
+test = "test"
+out = "out"
+libs = ["lib"]
+solc_version = "0.8.24"
+optimizer = true
+optimizer_runs = 200
+
+[profile.default.fuzz]
+runs = 2000
+
+[profile.default.invariant]
+runs = 300
+depth = 30
+fail_on_revert = false
+
+# SMTChecker configuration: discharge the inline assert() invariants of
+# AllocationLedger by constrained-Horn-clause (CHC) solving, as described in
+# Sections 4.4 and 5.3.1 of the thesis.
+#
+# This lives in a dedicated profile because model checking is comparatively slow
+# and should not run on every `forge build`/`forge test`. To discharge the
+# invariants explicitly, run:
+#
+#     FOUNDRY_PROFILE=smtchecker forge build
+#
+# (z3 must be discoverable; see RUN_INSTRUCTIONS.md). The per-assertion result
+# is captured in SMTCHECKER_TRANSCRIPT.txt.
+[profile.smtchecker]
+src = "src"
+test = "test"
+
+[profile.smtchecker.model_checker]
+engine = "chc"
+targets = ["assert"]
+timeout = 30000
+contracts = { "src/AllocationLedger.sol" = ["AllocationLedger"] }
+show_proved_safe = true

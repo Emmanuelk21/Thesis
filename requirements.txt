@@ -1,0 +1,17 @@
+# Core reference model, interface, and evaluation harness use only the Python
+# standard library, so they run with no third-party packages.
+
+# --- Optional: the generative (retrieval-augmented) path of the interface -----
+# Install these to enable semantic retrieval and LLM-grounded answers about the
+# Fund's rules (Section 5.4.2). Without them the interface degrades gracefully to
+# transparent lexical retrieval over the same cited governance passages.
+sentence-transformers>=2.2.2
+faiss-cpu>=1.7.4
+
+# --- Optional: machine-checked discharge of the Solidity invariants -----------
+# The Solidity SMTChecker (invoked via Foundry) needs a z3 shared library. This
+# wheel provides libz3.so.4.12; see RUN_INSTRUCTIONS.md for how to expose it.
+z3-solver==4.12.2.0
+
+# The generation model itself is served locally by Ollama (https://ollama.com),
+# which is installed separately from pip (see RUN_INSTRUCTIONS.md).

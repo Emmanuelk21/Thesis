@@ -1,0 +1,24 @@
+# SMTChecker discharge transcript for AllocationLedger
+# solc Version: 0.8.24+commit.e11b9ed9.Linux.g++
+# z3 4.12.2 shared library; engine=chc; targets=assert; per-query timeout=30s
+# Reproduce: see RUN_INSTRUCTIONS.md (section 'Machine-checked discharge').
+
+Info: CHC: Assertion violation check is safe!
+   --> src/AllocationLedger.sol:192:9:
+    |
+192 |         assert(iplc + other == total); // (I1) conservation of funds
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Info: CHC: Assertion violation check is safe!
+   --> src/AllocationLedger.sol:193:9:
+    |
+193 |         assert(2 * iplc >= total); // (I2) mandatory minimum 50% to IPLCs
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Info: CHC: Assertion violation check is safe!
+   --> src/AllocationLedger.sol:234:9:
+    |
+234 |         assert(a.disbursed <= a.total); // (I3) no over-disbursement (per allocation)
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+EXIT: 0
